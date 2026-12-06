@@ -1,0 +1,6 @@
+{
+  "name": "La Maison des Halles",
+  "description": "Bistrot gastronomique chic au 19 Place des Halles à Tours — visite virtuelle immersive, carte interactive et réservation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
